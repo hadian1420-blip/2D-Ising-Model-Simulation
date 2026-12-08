@@ -67,3 +67,16 @@ Further improvements could include:
 This project provided practical experience in computational statistical physics, Monte Carlo simulation, numerical analysis, data visualization and the investigation of phase transitions.
 ## Author
 Hadia Nadeem 
+## Simulation Visualizations
+
+### 1. Magnetization vs Temperature
+![Magnetization](figures/magnetization_vs_temperature.png)
+
+### 2. Magnetic Susceptibility vs Temperature
+![Susceptibility](figures/susceptibility_vs_temperature.png)
+
+### 3. Energy per Spin vs Temperature
+![Energy](figures/energy_vs_temperature.png)
+
+### 4. Peak Susceptibility vs Lattice Size
+![Peak Susceptibility](figures/peak_susceptibility_vs_lattice_size.png)
