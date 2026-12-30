@@ -1,25 +1,25 @@
 
 # 2D Ising Model Simulation (Metropolis Monte Carlo)
 
-Monte Carlo simulation of the two-dimensional square-lattice Ising model in Python, with a finite-size analysis near the critical temperature.
+Monte Carlo simulation of the two dimensional square lattice Ising model in Python, with a finite size analysis near the critical temperature.
 
 ## Overview
 
-The project implements the 2D Ising model (J = 1, h = 0, k_B = 1, periodic boundaries) with the Metropolis algorithm. It studies magnetization, energy, magnetic susceptibility and heat capacity as functions of temperature, and examines finite-size effects near the exact critical temperature Tc = 2 / ln(1 + sqrt(2)) = 2.2692.
+The project implements the 2D Ising model (J = 1, h = 0, k_B = 1, periodic boundaries) with the Metropolis algorithm. It studies magnetization, energy, magnetic susceptibility and heat capacity as functions of temperature, and examines finite size effects near the exact critical temperature Tc = 2 / ln(1 + sqrt(2)) = 2.2692.
 
 ## Repository contents
 
 | File | Description |
 |---|---|
-| `2D_Ising_Model_Simulation_Using_the_Metropolis_Algorithm.ipynb` | First-stage notebook (Google Colab): basic simulation, temperature sweep, initial finite-size study |
-| `ising_improved.py` | Faster, more accurate finite-size analysis (numba, error bars, Binder cumulant, scaling fit) |
+| `2D_Ising_Model_Simulation_Using_the_Metropolis_Algorithm.ipynb` | First stage notebook (Google Colab): basic simulation, temperature sweep, initial finite-size study |
+| `ising_improved.py` | Faster, more accurate finite size analysis (numba, error bars, Binder cumulant, scaling fit) |
 | `Figures/` | Plots produced by the notebook and the improved script |
 
 ## Methodology
 
-1. **Basic simulation:** random initial lattice, low- and high-temperature behavior.
+1. **Basic simulation:** random initial lattice, low and high temperature behavior.
 2. **Temperature sweep (L = 20):** magnetization, energy, susceptibility, heat capacity for T = 1.0 to 4.0.
-3. **Finite-size analysis (notebook):** L = 10, 20, 30 for T = 2.0 to 2.6 in steps of 0.1.
+3. **Finite size analysis (notebook):** L = 10, 20, 30 for T = 2.0 to 2.6 in steps of 0.1.
 4. **Improved analysis (`ising_improved.py`):** L = 10, 20, 30, 40; T = 2.00 to 2.60 in steps of 0.05; 5,000 equilibration and 20,000 measurement sweeps; 4 independent runs per point; error bars are the standard error of the mean.
 
 ## Results
